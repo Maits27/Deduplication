@@ -1,0 +1,13 @@
+streams:
+    - name: dedup_text_iter_0
+      documents:
+        - /paths/a/cada/uno/de/los/que/se/quieran/mantener/de/losjsonl.gz
+      output:
+        path: /path/a/la/carpeta/result
+        max_size_in_bytes: 1_000_000_000
+      attributes:
+        - bff_duplicate_text
+      filter:
+        exclude:
+          - "$@.attributes[?(@.bff_duplicate_text)]"
+processes: 16

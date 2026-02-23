@@ -1,0 +1,16 @@
+documents:
+  - /paths/a/cada/uno/de/los/jsonl.gz
+work_dir:
+  input: /path/a/la/carpeta/tmp/input
+  output: /path/a/la/carpeta/tmp/output
+dedupe:
+  name: bff_duplicate_text
+  documents:
+    attribute_name: bff_duplicate_text
+    key: $.text
+bloom_filter:
+  file: /path/al/fichero/del/filtro/bff_duplicate_text.bin
+  read_only: false
+  estimated_doc_count: 3877787
+  desired_false_positive_rate: 0.0001
+processes: 1
